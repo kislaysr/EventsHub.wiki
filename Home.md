@@ -1,16 +1,25 @@
-Welcome to the EventsHub wiki!
+![langingpage](https://cloud.githubusercontent.com/assets/15524277/20228746/c8966de8-a878-11e6-9441-86d76b852a11.png)Welcome to the EventsHub wiki!
 # EVENTSHUB
 
 ***
 
 The project aims at providing user-friendly cloud-based solution for students to view 
 events and for organizers to manage events and publicize the same.
+
+***
+
 THE  PROBLEM
 The current medium of publicity of events in most of the colleges is primitive like 
 posters and Facebook pages. The problem with this model is its reachability and 
 management. People have to go to different places to find the events and their 
 details and the organizers face the same problem.
+
+***
+
 SOLUTION
+
+***
+
 We provide a common platform for the users to view all the events happening inside
 the university at one place. It also simplifies the process of publicizing the events for 
 the organizers. It provides optimum reachability. 
